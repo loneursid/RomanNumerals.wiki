@@ -16,3 +16,6 @@ Const expressions can be used inside other const expression.
 
 #### and collections
 ReadOnlyCollection
+
+### arrays
+Cannot be initialized at compile time.

@@ -18,8 +18,8 @@ Const expressions can be used inside other const expression.
 ReadOnlyCollection
 
 ### Arrays
-- are full objects and not an addressable region of continuous memory as in C or C++
-- cannot be initialized at compile time and thus, cannot be const
+- are full objects and not an addressable region of continuous memory as in C or C++.
+- cannot be initialized at compile time and thus, cannot be const.
 #### Marking an array readonly
-- will only prevent the reference from being modified, 
+- will only prevent the reference from being modified.
 - won't prevent its individual elements from being modified. Use a ReadOnlyCollection<> for that purpose. 

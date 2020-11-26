@@ -11,3 +11,8 @@ Can only be applied to constant expressions and not to variables or methods.
 The compiler must be able to fully evaluate the const at compile time.
 
 Const expressions can be used inside other const expression.
+
+### readonly
+
+#### and collections
+ReadOnlyCollection

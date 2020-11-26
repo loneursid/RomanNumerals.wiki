@@ -5,3 +5,9 @@ Katas, like this one, are perfect to start learning a new programming languages.
 - Learned about test support in the language
 ## Things I've learned
 Arrays are objects that are initialized at runtime
+### const
+Can only be applied to constant expressions and not to variables or methods.
+
+The compiler must be able to fully evaluate the const at compile time.
+
+Const expressions can be used inside other const expression.

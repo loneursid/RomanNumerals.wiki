@@ -18,7 +18,7 @@ Const expressions can be used inside other const expression.
 ReadOnlyCollection
 
 ### Arrays
-- are objects and not an addressable region of continuous memory as in C or C++
+- are full objects and not an addressable region of continuous memory as in C or C++
 - cannot be initialized at compile time
 #### Marking an array readonly
 - will only prevent the reference from being modified, 

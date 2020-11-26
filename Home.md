@@ -21,5 +21,4 @@ ReadOnlyCollection
 - are objects and not an addressable region of continuous memory as in C or C++
 - cannot be initialized at compile time
 #### Marking an array readonly
-- will only prevent the reference from being modified
-- will not prevent the individual elements from being modified. Use a ReadOnlyCollection<> for that purpose. 
+- will only prevent the reference from being modified, not its individual elements. Use a ReadOnlyCollection<> for that purpose. 

@@ -18,4 +18,5 @@ Const expressions can be used inside other const expression.
 ReadOnlyCollection
 
 ### arrays
-Cannot be initialized at compile time.
+- are objects; not an addressable region of continuous memory as in C or C++
+- cannot be initialized at compile time

@@ -5,4 +5,3 @@ Katas, like this one, are perfect to start learning a new programming languages.
 - Learned about test support in the language
 ## Things I've learned
 Arrays are objects that are initialized at runtime
-- 
